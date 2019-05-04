@@ -27,7 +27,7 @@ cd OpenWPM
 ./build-extension.sh
 ```
 
-### 3. Run manual test mode (without any custom extension installed) to see what is being collected:
+### 3. Run manual test mode to see what is being collected:
 ```
 python -m test.manual_test
 ```
