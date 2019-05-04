@@ -1,6 +1,6 @@
-### 1. Setup our fork of OpenWPM:
+### 1. Setup the Prebid.js fork of OpenWPM:
 ```
-git clone git@github.com:mercator-working-group/OpenWPM.git -b prebid-events-poc
+git clone git@github.com:mercator-working-group/OpenWPM.git -b prebid-js
 cd OpenWPM
 ./build-extension.sh
 cd -
@@ -13,7 +13,7 @@ export FIREFOX_BINARY="$(PWD)/Nightly.app/Contents/MacOS/firefox-bin"
 python demo.py
 ```
 
-### 2. Setup our modified instrumentation. 
+### 2. Setup the Prebid.js fork of the OpenWPM instrumentation
 
 Run in a the parent folder of the OpenWPM folder from above, so that OpenWPM and openwpm-webext-instrumentation are next to each other in the same directory:
 ```
