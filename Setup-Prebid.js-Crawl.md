@@ -1,6 +1,6 @@
 ### 1. Setup our fork of OpenWPM:
 ```
-git clone git@github.com:mercator-working-group/OpenWPM.git -b master
+git clone git@github.com:mercator-working-group/OpenWPM.git -b prebid-events-poc
 cd OpenWPM
 ./build-extension.sh
 cd -
