@@ -1,6 +1,6 @@
 ### 1. Setup the Prebid.js fork of OpenWPM:
 ```
-git clone git@github.com:mercator-working-group/OpenWPM.git -b prebid-js
+git clone git@github.com:mercator-working-group/OpenWPM.git -b master
 cd OpenWPM
 ./build-extension.sh
 cd -
